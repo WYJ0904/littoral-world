@@ -1,0 +1,6 @@
+{
+  "required": true, "package": "tempest.boats.mixin", "compatibilityLevel": "JAVA_25",
+  "mixins": ["BoatMotion"],
+  "client": ["BoatPose", "BoatRenderer", "PilotedCollision"],
+  "injectors": {"defaultRequire": 1}
+}

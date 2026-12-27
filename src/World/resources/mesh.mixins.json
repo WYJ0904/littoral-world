@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "littoral.mesh.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SodiumFluidMesh"],
+  "injectors": {"defaultRequire": 1}
+}

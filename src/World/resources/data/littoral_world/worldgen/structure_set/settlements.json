@@ -1,0 +1,20 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 9,
+    "salt": 102677361,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 9
+    }
+  },
+  "structures": [
+    {"structure": "littoral_world:port", "weight": 1},
+    {"structure": "littoral_world:plain", "weight": 1},
+    {"structure": "littoral_world:mountain", "weight": 1},
+    {"structure": "littoral_world:deserted", "weight": 1},
+    {"structure": "littoral_world:cottage", "weight": 1},
+    {"structure": "littoral_world:ruin", "weight": 1}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "littoral_world",
+  "version": "3.0.0",
+  "name": "Littoral World",
+  "description": "A living coastline, varied geology, settlements, structural physics and local weather for survival.",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["littoral.Littoral", "terra.Terra", "harbour.Settlements", "littoral.flow.Flow", "tempest.Tempest"],
+    "client": ["littoral.LittoralClient", "tempest.WeatherView", "dynamics.Dynamics", "dynamics.visual.RigidView"]
+  },
+  "mixins": ["littoral.mixins.json", "relief.mixins.json", "dynamics.mixins.json", "visual.mixins.json", "tempest.mixins.json", "boats.mixins.json", "immersion.mixins.json", "flow.mixins.json", "mesh.mixins.json"],
+  "depends": {
+    "minecraft": "=26.4.1",
+    "java": ">=25",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.170.0",
+    "iris": "=1.12.5",
+    "sodium": "=0.9.4"
+  },
+  "breaks": {"dynamics":"*", "tempest":"*", "terra_relief":"*"}
+}
+

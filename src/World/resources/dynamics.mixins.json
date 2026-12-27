@@ -1,0 +1,5 @@
+{
+  "required": true, "package": "dynamics.mixin", "compatibilityLevel": "JAVA_25",
+  "client": ["Blast", "Placement"],
+  "injectors": {"defaultRequire": 1}
+}

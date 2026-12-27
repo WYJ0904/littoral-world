@@ -1,0 +1,6 @@
+{
+  "type": "littoral_world:mountain",
+  "biomes": "#minecraft:is_overworld",
+  "spawn_overrides": {},
+  "step": "top_layer_modification"
+}

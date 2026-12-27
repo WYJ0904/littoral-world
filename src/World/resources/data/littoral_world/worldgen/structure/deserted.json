@@ -1,0 +1,6 @@
+{
+  "type": "littoral_world:deserted",
+  "biomes": "#minecraft:is_overworld",
+  "spawn_overrides": {},
+  "step": "top_layer_modification"
+}

@@ -1,0 +1,1 @@
+{"required":true,"package":"survey.mixin","compatibilityLevel":"JAVA_25","client":["Loop","TickTime","ReplayHook","RollCheck"],"injectors":{"defaultRequire":1}}

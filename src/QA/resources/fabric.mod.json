@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"lw_survey","version":"3.0.0","environment":"client","mixins":["lw-survey.mixins.json"],"entrypoints":{"client":["survey.Lab"]},"depends":{"littoral_world":"*"}}

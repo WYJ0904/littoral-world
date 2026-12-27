@@ -1,0 +1,6 @@
+{
+  "required": false,
+  "package": "dynamics.visual.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["RigidShadows", "RigidRebuild"]
+}
