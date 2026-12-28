@@ -1,0 +1,3 @@
+package net.minecraft.world.level.levelgen;
+
+public final class Heightmap {public enum Types {MOTION_BLOCKING_NO_LEAVES}}

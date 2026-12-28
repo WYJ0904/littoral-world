@@ -1,0 +1,41 @@
+inspect
+survey 12
+await survey
+site coast 1
+wait 6100
+settings
+press Littoral World
+press 灾害等级
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 允许永久破坏
+press 应用设置
+press 确认允许破坏
+cfg
+press 返回
+game
+check op weather thunder 110
+site bank
+check op tempest compound 100 66 0
+site high
+sneak on
+wait 12800
+sneak off
+boat crest
+surface on
+wait 2600
+boat status
+boat cargo
+wait 4300
+boat status
+boat cargo
+wait 3800
+boat cargo
+check op tempest stop
+await drain
+boat cargo
+surface off
+inspect
+quit

@@ -1,0 +1,61 @@
+cfg
+inspect
+wait 3500
+band start
+surface on
+wait 300
+check op tempest flood 90 33 0
+wait 8200
+clientinfo
+wait 4200
+shot underside
+wait 9200
+check op tempest stop
+await drain
+band stop
+surface off
+inspect
+survey 12
+await survey
+site coast 2
+wait 6800
+inspect
+rigid tower
+await physics
+inspect
+site return
+wait 900
+settings
+press Littoral World
+press 灾害等级
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 允许永久破坏
+press 应用设置
+press 确认允许破坏
+cfg
+press 返回
+game
+check op weather thunder 110
+site bank
+check op tempest compound 100 60 0
+surface on
+wait 12100
+boat offshore
+wait 3400
+boat status
+wait 7200
+boat cargo
+wait 11800
+boat cargo
+boat status
+wait 6400
+check op tempest stop
+boat cargo
+await drain
+boat cargo
+surface off
+inspect
+quit

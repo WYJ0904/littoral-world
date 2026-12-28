@@ -1,0 +1,62 @@
+cfg
+inspect
+survey 13
+await survey
+site coast 1
+wait 6000
+settings
+press Littoral World
+press 灾害等级
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 允许永久破坏
+press 应用设置
+press 确认允许破坏
+cfg
+press 返回
+game
+hydro start safety
+site bank
+check op tempest compound 100 95 0
+site high
+sneak on
+wait 21900
+sneak off
+boat channel
+surface on
+wait 4400
+boat status
+boat cargo
+wait 3100
+boat cargo
+boat off
+surface off
+site high
+sneak on
+wait 3600
+sneak off
+boat channel
+surface on
+wait 4300
+boat status
+boat cargo
+wait 2700
+boat off
+surface off
+wait 500
+boat swim
+wait 400
+boat stroke
+wait 2550
+inspect
+hydro sample
+surface on
+wait 4900
+inspect
+surface off
+check op tempest stop
+await drain
+hydro stop
+quit

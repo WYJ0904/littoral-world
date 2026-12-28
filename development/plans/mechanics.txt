@@ -1,0 +1,14 @@
+cfg
+check user tempest status
+check user tempest tornado
+check op tempest status
+inspect
+frames trial1
+rigid all
+await physics
+frames off
+inspect
+clientinfo
+survey 14
+await survey
+mark surveyed

@@ -1,0 +1,74 @@
+inspect
+survey 14
+await survey
+site coast 1
+wait 6500
+inspect
+mode creative
+wait 450
+site gate
+wait 600
+hydro start breach
+site build
+hydro wall
+check op tempest flood 90 55 0
+hydro dock
+wait 7200
+hydro wall
+wait 4000
+hydro raise 2
+wait 1250
+hydro wall
+wait 4800
+hydro wall
+shot crest
+hydro dig 4
+wait 1200
+hydro wall
+wait 2100
+hydro wall
+wait 2700
+hydro sample
+hydro undock
+check op tempest stop
+check op tempest status
+await drain
+hydro restore
+hydro stop
+site return
+wait 1200
+mode survival
+wait 450
+hydro start helm
+hydro stock 4
+site bank
+boat seat
+wait 1200
+boat status
+check op tempest compound 100 50 0
+wait 10200
+boat row 1 14
+wait 1300
+boat status
+wait 3500
+boat row 0 29
+wait 1900
+boat status
+clientinfo
+shot piloted
+boat off
+wait 1600
+surface on
+wait 4400
+inspect
+shot swimming
+wait 4600
+hydro sample
+check op tempest stop
+await drain
+surface off
+wait 1300
+inspect
+hydro stop
+weather
+quit

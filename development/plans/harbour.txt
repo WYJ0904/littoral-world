@@ -1,0 +1,61 @@
+inspect
+survey 14
+await survey
+site coast 1
+wait 5500
+inspect
+hydro coast
+settings
+press Littoral World
+press 灾害等级
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 允许永久破坏
+press 应用设置
+press 确认允许破坏
+cfg
+press 返回
+game
+wait 500
+hydro start shore
+hydro stock 6
+hydro sample
+site bank
+wait 200
+check op tempest compound 100 54 0
+site high
+sneak on
+wait 5900
+check op tempest status
+wait 4900
+clientinfo
+shot early
+wait 9100
+inspect
+hydro sample
+clientinfo
+shot incoming
+wait 13000
+hydro sample
+shot maximum
+clientinfo
+wait 15000
+check op tempest status
+wait 6000
+await drain
+sneak off
+wait 2100
+weather
+inspect
+site return
+wait 4800
+hydro sample
+hydro stop
+reopen
+wait 2700
+cfg
+inspect
+hydro verify
+quit

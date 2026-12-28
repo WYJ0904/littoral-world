@@ -1,0 +1,33 @@
+inspect
+cfg
+wait 2700
+settings
+press Littoral World
+press 允许永久破坏
+press 应用设置
+press 确认允许破坏
+cfg
+press 返回
+game
+check op weather thunder 120s
+check op tempest compound 100 60 0
+sneak on
+wait 11600
+sneak off
+weather
+boat crest
+surface on
+wait 1900
+boat status
+boat cargo
+wait 3200
+boat cargo
+boat status
+wait 4600
+boat cargo
+check op tempest stop
+await drain
+boat cargo
+surface off
+inspect
+quit

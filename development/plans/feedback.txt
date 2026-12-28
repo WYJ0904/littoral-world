@@ -1,0 +1,58 @@
+inspect
+wait 2200
+rigid blast
+await physics
+inspect
+survey 13
+await survey
+site coast 1
+wait 6700
+inspect
+settings
+press Littoral World
+press 灾害等级
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 允许永久破坏
+press 应用设置
+press 确认允许破坏
+cfg
+press 返回
+game
+wait 500
+cfg
+hydro start surge
+hydro stock 6
+audit start surge
+site bank
+wait 200
+check op tempest compound 100 60 0
+site high
+sneak on
+wait 12200
+clientinfo
+wait 10000
+hydro sample
+inspect
+wait 10900
+shot shore
+clientinfo
+wait 14000
+hydro sample
+wait 13900
+await drain
+sneak off
+wait 1200
+inspect
+site return
+wait 6800
+await quiet
+audit stop
+hydro stop
+reopen
+wait 2100
+cfg
+hydro verify
+quit

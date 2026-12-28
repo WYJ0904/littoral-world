@@ -34,5 +34,39 @@ src/build/world-core.bin 只包含原创模组和资源。本地单独编译的�
 
 爆炸与水灾的方块转交都通过同一个动态世界。网格体和构件按同一份状态推进。原生掉落权只授予一次，悬空或被预算拦下的目标不会提前写到落点。
 
+## 仅开发者使用
 
-本仓库不含内部验证记录、运行控制脚本和测试世界。测试模组只能用于隔离环境。
+```powershell
+py -3 -B src/build.py qa
+py -3 -B cp.py
+py -3 -B src/Installer/tests.py dist/Littoral-World-3.0-Setup.exe lab/install-test development/install-test.json
+```
+
+最后一条要求 lab/install-test 尚不存在。它在项目内创建仿真根目录和独立测试实例，向这个仿真根目录写入测试标记及模拟缺损文件，验证版本隔离、拒绝覆盖、改档、备份卸载与恢复。不得将目标改为真实游戏路径。用作构建输入的本地依赖只读。
+
+src/QA 是额外的测试模组，使用独立身份和专用目录，通过游戏 API 新建或重开私有世界。它会搭建、拆撑、引爆和验证灾害。只有 run.py 通过专用 JVM 参数注入，不在玩家版注册。不要在个人世界或已有日常实例上执行测试。development/plans 是内部验证序列，不是玩家聊天命令。部分测试需要先有特定回归现场，例如已保存的高空浮岛案例。原始世界和第三方游戏文件不随包分发。
+
+development 下还包含独立算法测试、审查用例和性能统计脚本。部分脚本依赖私有测试生成的数据或之前的隔离输出目录，部分与模拟类型一起单独编译。不要把这些目录直接合并进生产 classpath。发布脚本 release.py 会核对特定发布构建的测试清单及验证数据，普通本地重建只需前述玩家版命令。
+
+参考[预算与依赖](预算与依赖.md)与[已知限制](已知限制.md)。
+
+## 离线回归
+
+在仓库根目录运行玩家版构建和 `py -3 -B cp.py` 后，用 PowerShell 7 逐项执行。以下脚本按默认 Windows 安装路径查找 JDK 25。运行前请检查本机安装，测试时使用新的源码目录，勿覆盖自己的数据。
+
+```powershell
+./development/basin/verify.ps1
+./development/basin/verify.ps1 strait
+./development/rigid/verify.ps1
+./development/structure/verify.ps1
+./development/blast/verify.ps1
+./development/damage/verify.ps1
+./development/damage/verify-grid.ps1
+./development/immersion/verify.ps1
+./development/hydroview/verify.ps1
+py -3 -B development/hydroqa/test_analyse.py
+```
+
+夹具包括模拟港口的方块变更与视角数值、海峡的列高和类别、刚体求解的数字回放，不包含存档、玩家数据或客户端。离线故障注入会记录模拟的 GPU 错误，请同时核对退出代码和末行 PASS。原始现场分析脚本可能需要自建场景的数据，不能将历史观测当作这次测试的结果。
+
+用户安装包所需的是 dist 中的 EXE 和同一轮生成的三个 CMD，以及本仓库的授权与用户说明。历史 `release.py` 专用于带原始验收记录的内部归档，不能用来代替公开源码目录或作为普通构建的必需步骤。

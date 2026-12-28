@@ -1,0 +1,19 @@
+cfg
+inspect
+frames pass2
+rigid iron
+await physics
+frames off
+inspect
+transit
+await release
+suspend
+wait 500
+inspect
+await quiet
+ownership
+cfg
+rigid blast
+await physics
+inspect
+quit

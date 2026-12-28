@@ -1,0 +1,62 @@
+cfg
+inspect
+wait 14500
+perf start survival
+wait 20000
+perf stop
+wait 1800
+rigid stress
+await collapse
+perf start collapse
+perf mark support
+wait 9500
+perf stop
+await physics
+wait 2200
+inspect
+rigid blast
+await fuse
+perf start tnt
+perf mark lit
+wait 11000
+perf stop
+await physics
+wait 2300
+inspect
+survey 14
+await survey
+site coast 1
+wait 8800
+inspect
+settings
+press Littoral World
+press 灾害等级
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 灾害强度
+press 允许永久破坏
+press 应用设置
+press 确认允许破坏
+cfg
+press 返回
+game
+wait 1400
+site bank
+wait 200
+check op tempest compound 100 62 0
+site high
+sneak on
+wait 14200
+clientinfo
+perf start compound
+perf mark flood_and_funnel
+wait 33500
+perf stop
+clientinfo
+wait 15400
+await drain
+sneak off
+wait 1500
+inspect
+quit

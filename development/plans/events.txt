@@ -1,0 +1,86 @@
+inspect
+wait 1400
+frames cross
+rigid iron
+await physics
+frames off
+sand
+await sand
+rigid blast
+await physics
+inspect
+survey 11
+await survey
+site upland
+wait 4800
+inspect
+settings
+press Littoral World
+press 自然天气概率
+press 自然天气概率
+press 自然天气概率
+press 自然天气概率
+press 自然天气概率
+press 自然天气概率
+press 自然天气概率
+press 自然天气概率
+press 自然天气概率
+press 应用设置
+press 返回
+game
+cfg
+await event
+wait 6900
+clientinfo
+check user tempest status
+check op tempest stop
+await drain
+settings
+press Littoral World
+press 自然天气概率
+press 应用设置
+press 返回
+game
+check op weather clear
+check user tempest tornado
+check op tempest tornado 150 10 24
+check op tempest thunder 60 9 24
+check op tempest flood 90 30 161
+check op tempest tornado 55 10 24
+wait 2500
+clientinfo
+check user tempest status
+check op tempest stop
+wait 500
+check op tempest thunder 55 10 24
+wait 2500
+clientinfo
+check user tempest status
+check op tempest stop
+wait 500
+check op tempest sand 55 10 24
+wait 2500
+clientinfo
+check user tempest status
+check op tempest stop
+wait 500
+check op tempest blizzard 55 10 24
+wait 2500
+clientinfo
+check user tempest status
+check op tempest stop
+wait 500
+check op tempest flood 65 25 0
+wait 7800
+clientinfo
+settings
+press Littoral World
+press 灾害等级
+press 灾害等级
+press 应用设置
+press 返回
+game
+check op tempest status
+await drain
+inspect
+quit

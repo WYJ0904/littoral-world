@@ -1,0 +1,5 @@
+LICENSE -text
+src/Littoral/** -text
+src/World/resources/** -text
+development/**/*.bin -text
+development/**/*.gz -text

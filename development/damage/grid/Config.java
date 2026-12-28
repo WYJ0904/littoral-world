@@ -1,0 +1,1 @@
+package littoral; public record Config(int disaster,int severity,int physics){public int maxBodies(){return 192;}public int radius(){return 48;}public static Config cfg;public static Config current(){return cfg;}}
